@@ -1,5 +1,5 @@
-package wasi:spi;
+package wasi:spi@0.2.0;
 
-world wasi-spi-world {
+world imports {
     import spi;
 }
